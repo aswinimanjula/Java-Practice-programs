@@ -5,6 +5,8 @@ public static void main(String[] args) {
 	try {
 		System.out.println("outer try");
 		try {
+			
+			
 		int a=10/10;
 	}
 	catch(ArithmeticException e) {
